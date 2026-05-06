@@ -30,7 +30,7 @@
     "@usebruno/schema": "0.7.0",
     "about-window": "^1.15.2",
     "aws4-axios": "^3.3.0",
-    "axios": "1.7.5",
+    "axios": "1.15.2",
     "chai": "^4.3.7",
     "chokidar": "^3.5.3",
     "content-disposition": "^0.5.4",
@@ -62,7 +62,7 @@
     "dmg-license": "^1.0.11"
   },
   "devDependencies": {
-    "electron": "31.2.1",
+    "electron": "39.8.5",
     "electron-builder": "25.1.8"
   }
 }
